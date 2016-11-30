@@ -9,7 +9,7 @@ At last, what i understood was... i required arrangement. Also, that is the plac
 What are the elements of this Video Titan 3 
 
 What does a video Titan really do ? 
-
+[WORDPRESS PLUGIN](https://www.youtube.com/watch?v=dvtMm8oQvoI)
 Here"s the simple 4 stage equation that me and my video Titans take after... 
 
 Step 1 
@@ -30,6 +30,7 @@ A web flag or pennant advertisement is a type of publicizing on the World Wide W
 
 Go from new thought, to productive video in 1 minute... 
 
+
 Step 3 
 
 Fabricate video sites . 
@@ -43,5 +44,5 @@ This product gives you a chance to choose from 10 video pages that made me $1 mi
 $24,000 being developed expenses to make a definitive video programming for 2016 
 
 •	Insane five-programming video advertising suite, made by an advertiser who made over $1 million with video since 2010 
-
+[CLICK HERE](https://www.youtube.com/watch?v=dvtMm8oQvoI)
 •	1 Click Video Creator EXTREME - make video movements in a couple clicks. with 30 layouts included
