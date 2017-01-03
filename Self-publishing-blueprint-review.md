@@ -2,7 +2,7 @@ Majority of blogs fail within a few months of starting out. Mostly because they 
 
 Having failed quite a few times and spending countless hours researching and experimenting, I learned that the issue always comes down to a solid setup.
 
-This is the reason why you see expert bloggers starting one successful blog after another. They have figured out the right set of tools they need to increase conversion, get a lot of traffic from SEO, increase engagement through social media, while making money from their passion.
+[This is](http://selfpublishingblueprintreview.com/) the reason why you see expert bloggers starting one successful blog after another. They have figured out the right set of tools they need to increase conversion, get a lot of traffic from SEO, increase engagement through social media, while making money from their passion.
 
 I created WPBeginner to offer users what I wish I had when I was starting out.
 
@@ -37,7 +37,7 @@ There's frequently a superior alternative for those of us starving in garrets: f
 
 If you are searching for a honest to goodness review of Self-Publishing Blueprint, this is the right place to come. Preceding any purchase decision, you should examine the going with thing bits of knowledge about Self-Publishing Blueprint review, so you can have the most astute identity to make it right. 
 
-Freely distributing Blueprint Review – Overview 
+Freely distributing [Blueprint Review](http://selfpublishingblueprintreview.com/) – Overview 
 
 Vendor: Bryan Biernat 
 
